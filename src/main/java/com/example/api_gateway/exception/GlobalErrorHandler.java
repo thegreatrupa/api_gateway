@@ -38,7 +38,7 @@ public class GlobalErrorHandler implements ErrorWebExceptionHandler {
         errorResponse.put("status", status.value());
         errorResponse.put("error", status.getReasonPhrase());
         errorResponse.put("message", message);
-        errorResponse.put("path", exchange.getRequest().getPath().value());
+//        errorResponse.put("path", exchange.getRequest().getPath().value());
 
         byte[] bytes;
         try {
