@@ -1,0 +1,12 @@
+services:
+  order-service:
+    image: thegreatrupa/api-gateway:latest
+    container_name: api-gateway
+
+    env_file:
+      - .env
+
+    ports:
+      - "8080:8080"
+
+    restart: unless-stopped
