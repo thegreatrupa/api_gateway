@@ -1,5 +1,5 @@
 services:
-  order-service:
+  api-gateway:
     image: thegreatrupa/api-gateway:latest
     container_name: api-gateway
 
